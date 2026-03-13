@@ -1,0 +1,63 @@
+{% extends "layout/base.html" %}
+
+{% block page_title %}{{ title }} - Gaviscon Technologie{% endblock %}
+
+{% block content %}
+<section class="container my-5">
+    <h2 class="text-center mb-5">Nos Services Informatiques</h2>
+    
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card h-100 p-4">
+                <h3 class="text-primary">💻 Infrastructure IT</h3>
+                <p>Conception, déploiement et maintenance d'infrastructures informatiques robustes et scalables.</p>
+                <ul>
+                    <li>Serveurs physiques et virtualisés</li>
+                    <li>Storage SAN/NAS</li>
+                    <li>Sauvegarde et récupération de données</li>
+                </ul>
+                <a href="/contact" class="btn btn-primary btn-sm mt-auto">Nous contacter</a>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 p-4">
+                <h3 class="text-primary">🌐 Services Cloud</h3>
+                <p>Migration et gestion de services cloud sur Azure, AWS ou solutions hybrides.</p>
+                <ul>
+                    <li>Migration vers le cloud</li>
+                    <li>Gestion des ressources cloud</li>
+                    <li>Optimisation des coûts</li>
+                </ul>
+                <a href="/contact" class="btn btn-primary btn-sm mt-auto">Nous contacter</a>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 p-4">
+                <h3 class="text-primary">🛡️ Support Technique</h3>
+                <p>Support professionnel 24/7 pour vos systèmes critiques.</p>
+                <ul>
+                    <li>Helpdesk Level 1, 2, 3</li>
+                    <li>Support téléphonique prioritaire</li>
+                    <li>Gestion des tickets</li>
+                </ul>
+                <a href="/contact" class="btn btn-primary btn-sm mt-auto">Nous contacter</a>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 p-4">
+                <h3 class="text-primary">🔐 Gestion des Licences</h3>
+                <p>Optimisation et gestion complète de votre base de licences.</p>
+                <ul>
+                    <li>Audit de conformité</li>
+                    <li>Gestion des renouvellements</li>
+                    <li>Conseil en licensing</li>
+                </ul>
+                <a href="/contact" class="btn btn-primary btn-sm mt-auto">Nous contacter</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

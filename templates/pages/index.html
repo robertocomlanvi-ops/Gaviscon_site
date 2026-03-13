@@ -1,0 +1,40 @@
+{% extends "layout/base.html" %}
+
+{% block page_title %}{{ title }} - Gaviscon Technologie{% endblock %}
+
+{% block content %}
+<header class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-3 fw-bold">L'Architecture Réseau de Demain</h1>
+        <p class="lead text-secondary">Expertise en infrastructures critiques, cybersécurité et solutions IT sur mesure.</p>
+        <a href="/contact" class="btn btn-primary btn-lg mt-3">Obtenir un Audit Gratuit</a>
+    </div>
+</header>
+
+<section class="container my-5">
+    <h2 class="text-center mb-5">Nos Domaines d'Intervention</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 p-4">
+                <h3>🌐 Réseaux & Télécoms</h3>
+                <p>Déploiement de fibres, configuration de routeurs Cisco/Juniper et gestion de VLANs complexes.</p>
+                <a href="/reseaux" class="btn btn-outline-primary btn-sm mt-auto">En savoir plus →</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 p-4">
+                <h3>🛡️ Cybersécurité</h3>
+                <p>Protection contre les intrusions, VPN SSL, et mise en place de Firewalls nouvelle génération.</p>
+                <a href="/securite" class="btn btn-outline-primary btn-sm mt-auto">En savoir plus →</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 p-4">
+                <h3>☁️ Solutions Cloud</h3>
+                <p>Migration vers Azure/AWS et gestion de serveurs virtualisés sous Proxmox ou VMware.</p>
+                <a href="/services" class="btn btn-outline-primary btn-sm mt-auto">En savoir plus →</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

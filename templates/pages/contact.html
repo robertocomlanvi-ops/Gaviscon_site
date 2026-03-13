@@ -1,0 +1,45 @@
+{% extends "layout/base.html" %}
+
+{% block page_title %}{{ title }} - Gaviscon Technologie{% endblock %}
+
+{% block content %}
+<div class="container my-5" style="max-width: 600px;">
+    <h2 class="text-center mb-4">Besoin d'une expertise réseau ?</h2>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for category, message in messages %}
+          <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+            {{ message }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+          </div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST" class="p-4 rounded shadow" style="background-color: #1e293b;">
+        <div class="mb-3">
+            <label class="form-label">Nom complet</label>
+            <input type="text" name="nom" class="form-control" placeholder="Ex: Jean Dupont" required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Email professionnel</label>
+            <input type="email" name="email" class="form-control" placeholder="nom@entreprise.com" required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Sujet</label>
+            <select name="sujet" class="form-select">
+                <option>Audit Réseau</option>
+                <option>Installation Firewall</option>
+                <option>Maintenance Serveurs</option>
+                <option>Autre</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Votre message</label>
+            <textarea name="message" class="form-control" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100 fw-bold">Envoyer ma demande</button>
+    </form>
+</div>
+{% endblock %}
